@@ -27,7 +27,7 @@ This project explores the relationship between Pokémon attributes and the moves
 ```
 pokemon-move-analysis/
 │
-├── MiniProject_godse.ipynb          # Main Jupyter Notebook (full analysis)
+├── pokemon-move-analysis.ipynb          # Main Jupyter Notebook (full analysis)
 │
 ├── data/
 │   ├── raw/
@@ -43,7 +43,6 @@ pokemon-move-analysis/
 │   ├── Q2_plot.png                  # Scatter plot: Speed vs Avg Move Accuracy
 │   └── Q3_plot.png                  # Bar chart: Physical vs Special Move Power
 │
-├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
@@ -93,17 +92,15 @@ Raw JSON files are saved locally under `data/raw/` for reproducibility.
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/pokemon-move-analysis.git
+git clone https://github.com/omkargodse2174/pokemon-move-analysis.git
 cd pokemon-move-analysis
 
-# Install dependencies
-pip install -r requirements.txt
 ```
 
 ### Running the Notebook
 
 ```bash
-jupyter notebook MiniProject_godse.ipynb
+jupyter notebook pokemon-move-analysis.ipynb
 ```
 
 > **Note:** Running the notebook from scratch will re-fetch data from PokeAPI (~350 API calls with a 0.15–0.2s delay). This takes approximately 1–2 minutes. If you want to skip fetching, the raw JSON files are already included in `data/raw/`.
